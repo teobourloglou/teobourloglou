@@ -134,19 +134,6 @@
     ],
     "projects": [
         {
-            "title"         : "qrumbl.io",
-            "description"   : "A SaaS product. On Closed BETA. Visit to see some more.",
-            "image"         : "/photos/projects/qrumblio.png",
-            "link"          : "https://qrumbl.io",
-            "technologies"  : [
-                "Laravel",
-                "Livewire",
-                "AlpineJS",
-                "TailwindCSS",
-                "Lemonsqueezy"
-            ]
-        },
-        {
             "title"         : "Animedoro Timer",
             "description"   : "The Animedoro studying method (inspired by Pomodoro) timer is built to help every anime loving student balance studying and binging anime.",
             "image"         : "/photos/projects/japanese_goblin.png",
